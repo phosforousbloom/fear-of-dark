@@ -20,7 +20,8 @@ abstract public class PlayerMixin {
     public void tick(Operation<Void> original) {
         Level level = player.level();
         if (player.tickCount % 10 == 0) {
-            if (!player.hasEffect(MobEffects.NIGHT_VISION) && !level.isClientSide()) {
+            if (!player.hasEffect(MobEffects.NIGHT_VISION) && !level.isClientSide() &&
+                    !player.isCreative() && !player.isSpectator()) {
                 int skyLight = level.getBrightness(LightLayer.SKY, player.blockPosition()) - level.getSkyDarken();
                 int blockLight = level.getBrightness(LightLayer.BLOCK, player.blockPosition());
 
