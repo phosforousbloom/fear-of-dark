@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "garden.inbloom.fear_of_dark.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
